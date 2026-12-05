@@ -22,6 +22,6 @@
 ![Админка Багет ДВ](admin-panel.jpg)
 
 ### Стек
-Next.js, React, TypeScript, собственная админка и система расчета.
+Next.js, React, TypeScript, Tailwind CSS, lucide-react, Sharp, xlsx, Nodemailer, qrcode, PM2.
 
 Связаться по похожим проектам можно в Telegram: [@volchw](https://t.me/volchw)
