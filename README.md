@@ -24,4 +24,4 @@
 ### Стек
 Next.js, React, TypeScript, Tailwind CSS, lucide-react, Sharp, xlsx, Nodemailer, qrcode, PM2.
 
-Связаться по похожим проектам можно в Telegram: [@volchw](https://t.me/volchw)
+Связаться по похожим проектам можно в Telegram: [@an_stelmakh](https://t.me/an_stelmakh)
